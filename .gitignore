@@ -1,0 +1,16 @@
+# Python junk
+__pycache__/
+*.pyc
+.venv/
+env/
+venv/
+
+# Local Database
+*.db
+*.sqlite3
+
+# Environment secrets
+.env
+
+# OS junk
+.DS_Store
